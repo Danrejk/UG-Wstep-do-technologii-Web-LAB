@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="banner">
+        Join us for React Conf on May 15-16.
+        <a href="#">Learn more.</a>
+    </div>
+
+
+    <div class="navbar">
+        <!-- musi być input -->
+        <img src="react.svg">
+        <input type="text" placeholder="Search" name="" id="">
+
+        <a href="#">Learn</a>
+        <a href="#">Reference</a>
+        <a href="#">Community</a>
+        <a href="#">Blog</a>
+    </div>
+
+    <div class="title-sect">
+        <img src="react.svg">
+        <h1>React</h1>
+        <h3>The library for web and native user interfaces</h3>
+
+        <div class="title-buttons">
+            <button>Learn React</button>
+            <button>API Reference</button>
+        </div>
+    </div>
+
+    <div class="content-sect">
+        <h1>
+            Create user interfaces from components
+        </h1>
+
+        <div class="desc">
+            React lets you build user interfaces out of individual pieces called components. Create your own React components like <code>Thumbnail</code>, <code>LikeButton</code>, and <code>Video</code>. Then combine them into entire screens, pages, and apps.
+        </div>
+
+        <div class="cards-container">
+            <div class="code-card">
+                <div class="title">
+                    Video.js
+                </div>
+                <pre>
+function Video({ video }) {
+    return (
+        &lt;div&gt;
+        &lt;Thumbnail video={video} /&gt;
+        &lt;a href={video.url}&gt;
+            &lt;h3>{video.title}&lt;/h3&gt;
+            &lt;p>{video.description}&lt;/p&gt;
+        &lt;/a&gt;
+        &lt;LikeButton video={video} /&gt;
+        &lt;/div&gt;
+    );
+}</pre>
+            </div>
+            
+            <div class="video-card-container">
+                <div class="video-card">
+                    <div class="movie-thumbnail"></div>
+                    <div class="movie-info">
+                        <div class="movie-title">My movie</div>
+                        <div class="movie-desc">Video description</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="desc">
+            Whether you work on your own or with thousands of other developers, using React feels the same. It is designed to let you seamlessly combine components written by independent people, teams, and organizations.
+        </div>
+
+    </div>
+
+    Write components with code and markup
+    React components are JavaScript functions. Want to show some content conditionally? Use an <code>if</code> statement. Displaying a list? Try array <code>map()</code>. Learning React is learning programming.
+
+</body>
+</html>
