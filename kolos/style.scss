@@ -1,0 +1,248 @@
+$text-primary: #10251c;
+$text-secondary: #52635a;
+$accent-primary: #1faa59;
+$accent-secondary: #b2d19f;
+$accent-background: #e5f7eb;
+$background-color: #d6e1d0;
+
+* {
+  margin: 0;
+}
+
+body {
+  color: $text-primary;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+}
+
+button,
+a {
+  color: inherit;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.navbar{
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  padding: 1rem 5rem 1rem 5rem;
+  color: $accent-primary;
+  align-items: center;
+  box-sizing: border-box;
+  background-color: $accent-background;
+
+  a{
+    text-decoration: none;
+  }
+
+  .brand{
+    font-weight: bolder;
+    font-size: 1.5rem;
+    
+    i{
+      padding-right: 2rem;
+    }
+  }
+
+  nav{
+    color: $text-primary;
+    display: flex;
+    gap: 1rem;
+  }
+
+  button{
+    background-color: $accent-secondary;
+    border: $text-primary 1px solid;
+    color: $text-primary;
+    padding: 0.5rem 1rem 0.5rem 1rem;
+    border-radius: 100vh;
+    font-weight: bold;
+  }
+}
+
+.main{
+  background-color: $background-color;
+  height: 100%;
+  display: flex;
+  padding-left: 20rem;
+  padding-right: 20rem;
+  justify-content: center;
+
+  .column{
+    display: flex;
+    width: 25%;
+    align-self: center;
+    margin-right: 25%;
+  }
+
+  .left{
+    gap: 1rem;
+    flex-direction: column;
+
+    h1{
+      font-size: xx-large;
+      margin: 0;
+    }
+
+    .private-tag{
+      color: $accent-primary;
+      text-transform: uppercase;
+      font-size: smaller;
+      font-weight: bold;
+    }
+
+    button{
+      align-self: flex-start;
+      background-color: $accent-secondary;
+      border: $text-primary 1px solid;
+      color: $text-primary;
+      padding: 0.5rem 1rem 0.5rem 1rem;
+      border-radius: 100vh;
+      margin-bottom: 0;
+      font-weight: bold;
+    }
+
+    .desc{
+      padding-bottom: 1rem;
+      color: $text-secondary;
+    }
+
+    .disclaimer{
+      font-size: x-small;
+      margin-top: 0.5rem;
+    }
+  }
+
+  .right{
+   .chat-container{
+    background-color: $accent-background;
+    width: 25rem;;
+    border: $text-secondary 1px solid;
+    border-radius: 1rem;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+
+    .chat-nav{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 1rem;
+      border-bottom: $text-secondary 1px solid;
+      margin-bottom: 1rem;
+
+      .fa-solid{
+        color: $accent-primary;
+      }
+
+      .fa-user{
+        background-color: $accent-secondary;
+        width: 2rem;
+        height: 2rem;
+        align-content: center;
+        margin-right: 1rem;
+        border-radius: 100vh;
+      }
+
+      .chat-title{
+        flex: 1;
+        h1{
+          margin: 0;
+          font-size: medium;
+        }
+        h2{
+          color: $text-secondary;
+          margin: 0;
+          font-size: small;
+          font-weight: 500;
+        }
+      }
+    }
+
+    .chat-body{
+      flex: 1;
+      display: flex;
+      position: relative;
+      flex-direction: column;
+      gap: 1rem;
+
+      .message{
+        width: 50%;
+        padding: 1rem;
+        display: flex;
+        gap: 0rem;
+        padding-bottom: 0.5rem;
+        flex-direction: column;
+  
+
+        .fa-regular{
+          color: $accent-primary;
+        }
+
+        .message-timestamp{
+          margin-left: auto;
+          font-size: small;
+          color: $text-secondary;
+        }
+
+      }
+
+      .recieved {
+        background-color: $background-color;
+        border-radius: 0.25rem 1rem 1rem 1rem;
+      }
+
+      .sent{
+        background-color: $accent-secondary;
+        border-radius: 1rem 0.25rem 1rem 1rem;
+        margin-left: auto;
+      }
+    }
+
+    .chat-input-panel{
+      background-color: $accent-background;
+      display: flex;
+      gap: 1rem;
+      border: $text-secondary 1px solid;
+      padding: 0.7rem;
+      border-radius: 100vh;
+
+      .input-section{
+        width: 100%;
+      }
+    }
+
+    .fa-heart{
+      position: absolute;
+      color: red;
+      background-color: pink;
+      width: 2rem;
+      height: 2rem;
+      align-content: center;
+      border-radius: 100vh;
+
+      right: -1rem;
+      top: 5rem;
+    }
+
+    .fa-lock{
+      position: absolute;
+      color: blue;
+      background-color: aqua;
+      width: 2rem;
+      height: 2rem;
+      align-content: center;
+      border-radius: 100vh;
+
+      left: -1rem;
+      bottom: 5rem;
+    }
+   } 
+  }
+}

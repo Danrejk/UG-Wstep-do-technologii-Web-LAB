@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- Font Awesome: umieść link w sekcji head -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- 
+  Html może być dowolnie modyfikowany, 
+  jednak wszystkie linki i przyciski muszą pozostać w tej samej formie 
+
+  Dopiski aria-label="" muszą zostać w html-u, jednak nie wnoszą one nic do rozwiązania i możesz je całkowicie ignorować. Natomiast jeżeli bardzo Ci przeszkadzają, możesz je usunąć.
+-->
+
+  <div class="navbar">
+    <a class="brand" href="#">
+      <i class="fa-brands fa-whatsapp"></i>WhatsApp
+    </a>
+    <nav aria-label="Nawigacja główna">
+      <a href="#">Funkcje <i class="fa-solid fa-chevron-down"></i></a>
+      <a href="#">Prywatność</a>
+      <a href="#">Pomoc</a>
+      <a href="#">Blog</a>
+      <a href="#">Dla firm</a>
+    </nav>
+    <button type="button" aria-label="Pobierz WhatsApp">Pobierz <i class="fa-solid fa-arrow-down"></i></button>
+    <!-- <button type="button" aria-label="Otwórz menu"><i class="fa-solid fa-bars"></i></button> -->
+  </div>
+
+  <div class="main">
+
+    <div class="column left">
+      <div class="private-tag">
+        <i class="fa-solid fa-lock"></i> Prywatne wiadomości
+      </div>
+
+      <h1>
+        Blisko, nawet gdy dzieli Was odległość.
+      </h1>
+
+      <div class="desc">
+        Wysyłaj wiadomości i dzwoń za darmo*. Bądź w kontakcie z najważniejszymi osobami, gdziekolwiek jesteś.
+      </div>
+      
+      <div>
+        <button type="button" aria-label="Pobierz WhatsApp">
+          Pobierz WhatsApp <i class="fa-solid fa-arrow-down"></i>
+        </button>
+
+        <div class="disclaimer">
+          * Mogą obowiązywać opłaty za przesyłanie danych.
+        </div>
+      </div>
+
+    </div>
+
+    <div class="column right">
+      <div class="chat-container">
+        <div class="chat-nav">
+
+          <i class="fa-solid fa-user"></i>
+          <div class="chat-title">
+            <h1>
+              Wakacyjna ekipa
+            </h1>
+            <h2>
+              4 osoby
+            </h2>
+          </div>
+          <i class="fa-solid fa-video"></i>
+        </div>
+
+        <div class="chat-body">
+          <div class="recieved message">
+            <div class="message-content">
+              Hej! Gotowi na weekend?
+            </div>
+            <div class="message-timestamp">
+              10:42
+            </div>
+          </div>
+
+          <div class="sent message">
+            <div class="message-content">
+              Już nie mogę się doczekać!
+            </div>
+            <div class="message-timestamp">
+              10:43 <i class="fa-solid fa-check-double"></i>
+            </div>
+          </div>
+
+          <div class="recieved message">
+            <div class="message-content">
+              <i class="fa-regular fa-image"></i> Plan wyjazdu
+            </div>
+            <div class="message-timestamp">
+              10:44
+            </div>
+          </div>
+
+          <div class="sent message">
+            <div class="message-content">
+              Wygląda świetnie
+            </div>
+            <div class="message-timestamp">
+              10:45 <i class="fa-solid fa-check-double"></i>
+            </div>
+          </div>           
+        
+        </div>
+
+        <div class="chat-input-panel">
+          <i class="fa-regular fa-face-smile"></i>
+
+          <span class="input-section">
+            Napisz wiadomość
+          </span>
+
+          <i class="fa-solid fa-paperclip"></i>
+          <i class="fa-solid fa-microphone"></i>
+        </div>
+
+        <i class="fa-solid fa-heart"></i>
+        <i class="fa-solid fa-lock"></i>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
